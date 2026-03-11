@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+.env
+state.json
+webhooks.json
+*.pyc
